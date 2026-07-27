@@ -1,0 +1,1001 @@
+Age,Years_Experience,Education_Level,Department,Job_Title,Performance_Score,Certifications,Salary
+34,12,Bachelor,HR,Director,2,0,87808
+38,12,Bachelor,Sales,Manager,4,6,75889
+27,1,Bachelor,Finance,Mid-Level,3,3,36761
+33,8,Bachelor,Sales,Manager,2,4,60737
+46,23,Bachelor,Sales,Junior,3,6,55790
+29,7,Bachelor,Marketing,Lead,1,7,56558
+29,6,Bachelor,Finance,Mid-Level,5,2,49037
+26,3,Master,Finance,Manager,5,0,71945
+39,17,High School,Finance,Manager,3,4,73247
+24,2,Bachelor,Sales,Lead,5,4,58104
+53,27,Bachelor,HR,Lead,2,1,76779
+31,5,PhD,Finance,Mid-Level,3,6,56797
+33,11,Bachelor,Operations,Junior,4,1,39230
+35,11,Bachelor,Sales,Mid-Level,2,0,39907
+46,20,PhD,Marketing,Junior,2,7,63854
+51,27,Master,HR,Senior,2,6,75700
+29,7,Master,Operations,Mid-Level,4,5,49700
+47,21,Bachelor,Operations,Director,1,6,96396
+44,21,Bachelor,Marketing,Senior,5,7,74899
+22,0,Master,HR,Lead,3,5,58184
+28,3,PhD,Sales,Junior,1,4,35965
+44,20,Master,Engineering,Manager,3,1,92051
+49,27,Master,HR,Manager,5,2,98305
+32,10,Bachelor,Marketing,Senior,4,6,59326
+28,2,Master,Operations,Senior,2,2,47508
+38,12,Bachelor,Sales,Lead,2,6,59713
+50,24,Bachelor,HR,Junior,4,4,58244
+41,16,Bachelor,Engineering,Senior,1,1,63306
+47,21,Bachelor,Engineering,Mid-Level,1,0,55479
+43,21,Bachelor,Finance,Junior,3,0,52248
+35,9,Bachelor,Finance,Mid-Level,4,0,49357
+43,20,Master,Marketing,Junior,1,6,51817
+37,11,Bachelor,HR,Junior,4,6,39483
+39,14,Master,HR,Junior,5,2,56488
+43,20,Bachelor,Operations,Director,2,1,92714
+31,9,Bachelor,Operations,Senior,2,7,50081
+35,13,Bachelor,Operations,Director,2,6,90877
+36,12,High School,Finance,Mid-Level,4,1,48120
+27,4,Bachelor,HR,Mid-Level,4,2,39814
+29,5,Bachelor,HR,Senior,3,6,47558
+46,23,High School,Engineering,Mid-Level,2,0,58205
+24,1,PhD,Finance,Junior,3,0,47993
+46,21,Bachelor,Sales,Senior,2,4,66961
+40,16,Master,Finance,Mid-Level,3,5,63692
+28,3,Bachelor,Sales,Senior,3,3,47542
+36,13,Master,Engineering,Senior,5,7,78443
+31,9,Master,Marketing,Junior,3,5,43624
+25,2,Master,HR,Junior,4,6,37199
+49,24,Bachelor,Engineering,Lead,3,1,82150
+26,2,Bachelor,HR,Senior,2,6,42195
+38,14,Bachelor,Operations,Junior,3,1,38585
+30,5,PhD,Marketing,Director,1,1,89010
+40,16,Master,Marketing,Junior,2,5,49154
+37,11,PhD,Engineering,Senior,1,3,71186
+43,21,Bachelor,Marketing,Director,2,4,98357
+41,19,Master,Sales,Mid-Level,4,5,66634
+45,23,PhD,Marketing,Junior,4,3,74144
+52,28,Bachelor,HR,Junior,4,0,59253
+34,10,High School,HR,Mid-Level,1,0,35921
+47,24,Master,HR,Junior,5,1,65505
+26,3,Master,HR,Senior,2,2,48205
+47,25,Master,Sales,Junior,4,6,68699
+53,27,Bachelor,Finance,Senior,2,6,76240
+48,25,Master,Operations,Director,1,1,98712
+28,5,Bachelor,Engineering,Lead,5,2,66991
+24,0,Bachelor,HR,Senior,1,7,37501
+45,19,Bachelor,Marketing,Mid-Level,2,3,56513
+44,22,Master,HR,Senior,5,7,81604
+50,27,Master,Marketing,Senior,5,7,90234
+41,15,Bachelor,Operations,Mid-Level,1,0,44535
+40,14,Bachelor,Operations,Junior,4,7,46088
+38,16,Master,Operations,Manager,2,6,77857
+33,7,Bachelor,Marketing,Mid-Level,3,5,41387
+53,27,Master,HR,Junior,3,2,63603
+51,25,Bachelor,Operations,Mid-Level,1,3,55441
+34,11,Bachelor,Sales,Mid-Level,2,0,39664
+48,26,Bachelor,Marketing,Lead,2,7,79268
+47,21,Bachelor,Marketing,Lead,1,5,69071
+46,20,Master,HR,Lead,2,2,74514
+32,9,Bachelor,Marketing,Junior,4,1,40168
+48,26,Bachelor,Marketing,Mid-Level,1,1,59298
+38,14,Master,Operations,Senior,4,1,69171
+52,29,Bachelor,HR,Junior,2,6,57308
+30,8,Bachelor,Operations,Mid-Level,1,3,34614
+27,1,PhD,Operations,Lead,2,1,60251
+26,4,Master,HR,Junior,1,6,33342
+27,5,Bachelor,Engineering,Senior,2,4,48359
+28,6,PhD,Operations,Mid-Level,4,6,57171
+44,20,Master,Sales,Junior,4,0,55225
+46,24,Bachelor,Sales,Mid-Level,2,6,62519
+24,0,Bachelor,Marketing,Director,1,3,68545
+48,22,Master,Sales,Lead,3,5,80628
+49,25,Master,Marketing,Director,4,7,117946
+32,6,Bachelor,Engineering,Senior,4,6,59459
+45,19,Master,HR,Junior,3,1,51686
+48,24,Master,HR,Senior,2,0,71979
+52,29,Bachelor,HR,Senior,1,2,68901
+36,11,Bachelor,Sales,Lead,2,1,60117
+37,15,Bachelor,Engineering,Junior,5,0,53447
+40,15,Master,Sales,Senior,4,4,70604
+32,10,High School,Sales,Junior,5,7,37303
+42,20,Master,Engineering,Mid-Level,4,2,71662
+29,3,Master,Engineering,Lead,4,4,70121
+34,12,Master,Engineering,Senior,5,5,77497
+28,6,Bachelor,Engineering,Mid-Level,5,0,50521
+27,3,Master,HR,Mid-Level,2,4,38254
+39,14,Bachelor,Finance,Senior,5,7,65493
+42,18,Master,Finance,Lead,2,7,83699
+30,8,Bachelor,Engineering,Manager,2,5,65480
+36,10,Bachelor,Finance,Director,2,7,84570
+31,7,Master,Finance,Lead,4,0,69661
+24,0,Bachelor,Engineering,Mid-Level,4,0,36582
+45,22,Bachelor,Finance,Senior,5,7,78290
+46,24,Master,Sales,Mid-Level,4,4,72897
+49,23,Master,Marketing,Mid-Level,5,0,76145
+31,7,Master,Marketing,Lead,4,1,68675
+36,12,Master,Engineering,Junior,1,7,47021
+47,21,Bachelor,HR,Manager,1,0,71597
+48,26,Bachelor,Engineering,Senior,5,3,82082
+26,3,Bachelor,HR,Senior,4,5,48698
+31,7,Bachelor,Marketing,Senior,4,7,56000
+25,2,PhD,Engineering,Manager,2,0,73706
+53,28,Master,Operations,Senior,3,3,85984
+30,8,Bachelor,Sales,Senior,5,0,52726
+53,28,Bachelor,Finance,Junior,3,0,58784
+26,1,PhD,HR,Senior,3,4,55032
+26,1,Bachelor,Operations,Junior,5,1,28693
+49,27,Master,Finance,Lead,4,7,95170
+34,12,Bachelor,Finance,Senior,5,5,63911
+40,14,Master,Engineering,Senior,3,7,76126
+50,27,High School,Finance,Junior,4,1,57411
+45,22,Master,Sales,Junior,1,2,52991
+37,11,PhD,Operations,Lead,5,4,82136
+51,25,Master,Finance,Junior,5,4,70858
+28,3,Master,Engineering,Junior,4,1,46289
+51,25,PhD,Sales,Junior,1,6,64994
+31,7,Master,Marketing,Director,1,4,87015
+31,8,Bachelor,Operations,Lead,4,7,61865
+48,22,Master,Finance,Mid-Level,2,1,66332
+28,4,Master,Engineering,Mid-Level,5,4,55702
+47,23,Bachelor,Marketing,Mid-Level,5,0,61807
+43,19,Master,Marketing,Lead,3,1,79284
+41,17,PhD,HR,Senior,4,1,78459
+35,10,PhD,Sales,Junior,3,7,50250
+38,14,Bachelor,Finance,Junior,3,3,44682
+52,27,Bachelor,Engineering,Junior,1,4,55612
+46,21,PhD,HR,Senior,5,4,94885
+32,8,Master,Sales,Lead,3,1,62171
+39,16,Bachelor,HR,Mid-Level,1,0,41274
+50,26,PhD,Operations,Junior,4,0,72939
+49,25,Master,Sales,Junior,3,5,62233
+35,11,Bachelor,Sales,Director,5,0,93898
+29,6,Master,Finance,Mid-Level,3,4,50960
+31,9,Bachelor,Sales,Lead,4,6,63635
+46,24,High School,HR,Senior,3,3,63041
+50,25,Bachelor,Sales,Mid-Level,5,1,69642
+49,24,Master,Finance,Mid-Level,1,2,62223
+32,9,High School,Finance,Junior,5,3,40417
+52,26,Bachelor,Operations,Senior,1,7,70537
+34,12,Bachelor,HR,Lead,2,7,62146
+43,18,Bachelor,Marketing,Senior,5,6,71991
+32,10,PhD,Marketing,Senior,5,2,74032
+35,12,Bachelor,Sales,Junior,4,3,42825
+43,20,Bachelor,Operations,Director,3,0,89908
+33,7,Master,Engineering,Lead,1,4,66831
+33,7,Bachelor,Sales,Mid-Level,1,6,36638
+26,3,Bachelor,Operations,Director,4,2,79154
+39,14,Bachelor,HR,Senior,4,6,63784
+49,27,Bachelor,HR,Senior,3,3,71652
+34,10,Bachelor,HR,Lead,3,4,56674
+36,10,Bachelor,HR,Lead,5,6,69437
+24,0,Bachelor,HR,Senior,2,2,41133
+41,16,PhD,Operations,Junior,3,1,53221
+40,14,Bachelor,Operations,Mid-Level,4,3,49195
+43,19,Master,Finance,Manager,3,1,87804
+30,5,Master,Marketing,Mid-Level,1,0,39717
+45,23,High School,HR,Mid-Level,2,1,56526
+46,21,Master,Engineering,Mid-Level,5,1,77851
+53,27,Bachelor,Operations,Mid-Level,1,5,60570
+47,24,PhD,Engineering,Senior,1,3,84772
+36,14,Bachelor,Engineering,Manager,2,0,73849
+32,8,Bachelor,Engineering,Mid-Level,5,1,56090
+39,13,High School,Finance,Junior,4,7,42771
+40,17,PhD,Operations,Junior,5,4,65165
+50,25,Bachelor,Engineering,Manager,3,2,90282
+39,16,Master,HR,Senior,1,1,59871
+43,17,High School,Sales,Mid-Level,3,0,46937
+30,4,Master,Engineering,Lead,4,1,69787
+42,19,Bachelor,Finance,Manager,3,2,82759
+44,19,Master,Operations,Lead,5,0,82421
+31,8,Bachelor,Finance,Manager,3,3,68449
+36,10,Bachelor,Engineering,Mid-Level,4,0,51680
+49,23,High School,Operations,Lead,4,3,75379
+45,21,Bachelor,Sales,Senior,4,0,68699
+24,0,Master,Engineering,Lead,5,7,71646
+39,17,High School,Finance,Lead,4,6,73856
+31,5,Master,Marketing,Lead,1,2,54866
+50,26,Bachelor,HR,Senior,4,2,77904
+24,1,Bachelor,Finance,Junior,3,0,26867
+39,14,Bachelor,Operations,Senior,3,6,58860
+51,28,Bachelor,Engineering,Director,3,1,111679
+50,25,Master,HR,Manager,5,2,97096
+44,20,Bachelor,Engineering,Junior,3,7,56490
+35,13,Bachelor,Operations,Junior,5,3,45841
+27,4,Master,Engineering,Junior,5,3,49080
+28,5,PhD,Marketing,Lead,4,4,76217
+28,5,Bachelor,HR,Lead,1,5,55552
+54,29,Bachelor,HR,Mid-Level,4,6,71379
+45,21,Master,Operations,Senior,4,5,76230
+52,29,Bachelor,Marketing,Lead,5,5,88260
+40,17,High School,Finance,Lead,5,3,71509
+35,13,Bachelor,Engineering,Senior,3,7,68570
+31,9,Master,Sales,Senior,3,7,63739
+37,13,Master,Engineering,Senior,4,4,71900
+36,12,High School,Engineering,Mid-Level,2,5,50828
+55,29,Bachelor,Finance,Senior,2,5,78953
+24,2,Bachelor,Engineering,Senior,3,0,50320
+55,29,Master,Marketing,Manager,2,0,97288
+30,5,High School,Marketing,Senior,3,0,46478
+54,28,Bachelor,HR,Lead,5,1,89162
+30,7,Master,Operations,Junior,4,5,44558
+37,11,Bachelor,Sales,Senior,1,7,53545
+36,12,Master,Engineering,Junior,4,7,56418
+35,10,Bachelor,Engineering,Mid-Level,3,1,50073
+34,11,High School,Finance,Lead,3,7,63848
+26,0,Bachelor,Operations,Director,4,4,76746
+41,16,Master,Marketing,Junior,3,6,51269
+40,15,Master,Sales,Mid-Level,2,3,53967
+33,10,Master,HR,Lead,2,5,64024
+38,12,Bachelor,Marketing,Mid-Level,3,7,50028
+42,17,Master,Operations,Senior,3,3,65339
+35,10,Bachelor,HR,Lead,2,7,60682
+49,27,Bachelor,Finance,Senior,3,6,76137
+36,11,Master,Finance,Junior,3,0,45393
+27,5,High School,Engineering,Mid-Level,4,5,44508
+34,8,High School,Operations,Lead,1,2,48182
+41,15,Bachelor,Sales,Senior,2,1,57844
+29,3,High School,HR,Junior,4,1,25239
+26,2,Bachelor,Marketing,Lead,1,5,45661
+53,27,Master,Operations,Junior,3,6,66361
+40,15,Bachelor,Operations,Lead,3,0,62807
+46,23,Master,Finance,Mid-Level,4,1,74289
+48,26,Master,Engineering,Director,3,0,118455
+49,25,Bachelor,Engineering,Mid-Level,5,4,77717
+55,29,Bachelor,HR,Mid-Level,4,3,69849
+50,24,Bachelor,Finance,Junior,1,6,50162
+34,11,Master,Operations,Mid-Level,4,2,51614
+33,10,Bachelor,Sales,Manager,2,3,61136
+28,4,Master,Finance,Director,4,3,89026
+46,24,Bachelor,HR,Mid-Level,3,4,63184
+43,17,Master,HR,Mid-Level,3,1,60534
+42,18,Bachelor,Finance,Lead,5,2,80707
+47,22,Bachelor,HR,Manager,5,1,85333
+47,22,PhD,Finance,Senior,5,5,98021
+29,5,Master,Marketing,Mid-Level,1,3,40303
+47,21,Bachelor,Finance,Mid-Level,5,5,68141
+41,17,Master,Finance,Senior,1,0,65304
+51,25,Bachelor,HR,Junior,5,3,59323
+28,5,Master,HR,Senior,1,1,49261
+27,3,Master,Engineering,Mid-Level,4,3,50833
+37,11,Bachelor,Engineering,Lead,4,0,68798
+42,18,High School,Marketing,Junior,3,4,43962
+52,28,Bachelor,Engineering,Senior,1,5,76104
+52,26,Bachelor,Finance,Senior,2,7,75966
+54,28,Master,HR,Senior,3,5,82917
+23,1,Bachelor,Engineering,Junior,4,1,33676
+40,16,Bachelor,Engineering,Senior,1,3,60353
+35,10,Master,Marketing,Senior,5,1,66218
+34,10,PhD,Operations,Senior,2,4,64360
+44,20,Bachelor,Marketing,Senior,4,3,72186
+41,15,Bachelor,Finance,Senior,3,7,65843
+25,1,Bachelor,HR,Lead,1,3,46037
+25,1,High School,Marketing,Mid-Level,2,7,30750
+47,22,PhD,Engineering,Lead,1,1,88980
+33,7,Bachelor,HR,Senior,5,1,57163
+36,12,Master,HR,Junior,3,0,43871
+32,9,Bachelor,Engineering,Junior,1,6,36482
+29,7,Master,Marketing,Mid-Level,4,6,55904
+54,29,Master,Engineering,Lead,3,4,98907
+27,3,Master,Operations,Lead,4,6,62895
+37,14,Bachelor,HR,Lead,1,0,59277
+53,29,High School,Sales,Senior,3,5,70768
+24,0,Bachelor,Sales,Mid-Level,4,7,37994
+36,10,PhD,Finance,Junior,5,3,57500
+32,6,Master,Engineering,Mid-Level,5,1,55731
+42,16,Master,Engineering,Mid-Level,1,3,59869
+49,26,Master,Finance,Junior,3,3,60359
+43,19,Master,Finance,Mid-Level,2,2,65405
+45,23,Bachelor,Finance,Senior,3,5,75768
+42,17,PhD,HR,Lead,5,2,86222
+47,21,Bachelor,Operations,Director,4,6,107996
+54,28,Bachelor,Engineering,Manager,2,3,96448
+45,21,Bachelor,HR,Senior,1,7,62839
+35,11,High School,Finance,Mid-Level,2,1,37847
+31,8,Bachelor,Engineering,Senior,1,7,57472
+27,4,Master,HR,Lead,2,3,57112
+35,9,High School,Operations,Junior,1,5,24622
+27,3,Master,HR,Mid-Level,1,7,41034
+26,4,Bachelor,Operations,Lead,2,2,49492
+52,27,Bachelor,Finance,Mid-Level,2,1,63417
+51,27,Bachelor,Operations,Senior,1,3,65355
+33,9,Bachelor,Engineering,Senior,5,4,64538
+33,10,Master,Finance,Junior,2,5,43978
+45,20,Bachelor,Engineering,Mid-Level,3,5,61022
+49,23,Master,Sales,Mid-Level,4,4,68304
+33,9,Bachelor,Marketing,Junior,1,7,32367
+53,27,Master,Operations,Junior,1,3,53200
+31,7,PhD,Marketing,Lead,4,5,76141
+27,1,Master,Marketing,Mid-Level,5,1,50589
+47,22,Bachelor,Operations,Senior,4,3,70209
+30,7,High School,Finance,Mid-Level,2,3,34958
+40,15,Bachelor,Sales,Manager,4,2,74300
+48,26,Master,Engineering,Mid-Level,1,5,71031
+44,21,High School,HR,Mid-Level,4,5,57349
+29,4,Bachelor,Engineering,Manager,3,4,66809
+48,26,Master,HR,Lead,2,2,82918
+48,24,Bachelor,Engineering,Junior,4,7,63872
+52,28,Master,Operations,Lead,1,6,87225
+28,2,Bachelor,Sales,Senior,2,7,40879
+34,11,High School,HR,Senior,1,7,46084
+36,12,Master,Finance,Junior,5,2,54670
+35,12,Bachelor,Engineering,Junior,3,5,44346
+33,9,Master,Engineering,Lead,5,3,79069
+29,3,Bachelor,HR,Senior,3,2,43276
+33,8,Bachelor,Finance,Mid-Level,4,4,49874
+47,21,Master,Finance,Lead,2,2,78523
+45,23,Master,Operations,Lead,4,4,88724
+46,22,Master,Operations,Junior,3,7,58753
+48,26,Bachelor,Operations,Senior,3,6,73303
+23,1,Master,Operations,Junior,3,2,29190
+41,18,Bachelor,Operations,Lead,1,4,66661
+24,0,High School,Operations,Senior,2,2,31696
+46,24,PhD,Sales,Director,4,6,120465
+53,28,Bachelor,Finance,Junior,4,7,68202
+28,6,PhD,Operations,Junior,5,2,49391
+41,16,Bachelor,Finance,Mid-Level,3,1,53511
+25,2,Bachelor,Finance,Mid-Level,3,4,40037
+41,19,Bachelor,Marketing,Mid-Level,3,6,58115
+45,19,Master,Sales,Manager,4,4,91261
+43,20,Master,Operations,Mid-Level,5,4,67330
+54,29,Master,Engineering,Mid-Level,1,0,72378
+25,2,Master,HR,Lead,2,6,56633
+24,2,Master,Engineering,Mid-Level,1,2,42642
+40,16,Master,Sales,Lead,4,4,81777
+30,6,Bachelor,HR,Junior,3,5,32347
+51,26,Bachelor,Sales,Senior,2,0,68924
+50,25,Bachelor,Finance,Junior,4,1,56534
+37,13,PhD,HR,Junior,4,4,58324
+41,16,PhD,Finance,Manager,4,7,95399
+40,17,High School,Engineering,Junior,2,4,44636
+38,12,Master,Engineering,Senior,2,0,64580
+45,19,PhD,HR,Mid-Level,5,2,74818
+51,28,Bachelor,HR,Mid-Level,5,5,69679
+45,19,Master,Operations,Manager,1,7,75677
+42,20,PhD,Sales,Junior,2,1,63221
+49,26,High School,Operations,Senior,2,7,66959
+42,17,Master,Sales,Director,2,4,100208
+26,3,Bachelor,Operations,Senior,5,2,48775
+24,0,PhD,Finance,Manager,4,6,78751
+42,17,PhD,HR,Junior,3,5,61790
+24,0,PhD,Engineering,Mid-Level,5,6,59395
+50,25,Bachelor,Sales,Mid-Level,2,5,58380
+51,25,Master,Sales,Lead,5,1,90034
+35,12,Master,Engineering,Director,1,3,95843
+41,19,Bachelor,Operations,Mid-Level,2,5,52634
+44,19,Master,Sales,Senior,1,3,66376
+47,22,High School,Finance,Junior,2,6,49997
+33,9,Master,HR,Senior,5,5,65370
+52,26,Bachelor,Engineering,Senior,4,1,79526
+34,10,Bachelor,HR,Director,3,0,84500
+32,8,High School,Sales,Senior,1,1,36713
+34,8,Master,Sales,Mid-Level,5,1,55491
+26,4,Bachelor,Engineering,Junior,4,0,36995
+49,25,Master,Finance,Junior,5,0,68323
+24,0,High School,Marketing,Mid-Level,1,2,21212
+41,16,Bachelor,Engineering,Mid-Level,3,5,60519
+47,21,Bachelor,Marketing,Manager,5,6,89956
+24,1,Master,Operations,Senior,2,2,45707
+45,23,Bachelor,Marketing,Senior,4,0,73783
+34,12,Master,Finance,Junior,5,3,56626
+34,8,Master,Operations,Manager,4,6,75271
+53,28,Master,Marketing,Lead,2,3,87689
+28,3,Bachelor,Operations,Junior,3,1,26862
+30,4,High School,Marketing,Lead,3,4,48721
+35,10,Master,Finance,Senior,2,1,60642
+45,23,High School,Marketing,Junior,4,1,49633
+40,18,Master,Marketing,Senior,5,4,77820
+43,20,Bachelor,Marketing,Senior,2,5,62046
+28,2,PhD,Engineering,Junior,1,0,38344
+35,11,Master,Engineering,Manager,4,3,82728
+49,25,PhD,Engineering,Lead,3,1,101290
+41,18,Bachelor,Finance,Senior,2,4,65171
+41,18,Master,Operations,Senior,3,2,71479
+37,12,Bachelor,Sales,Mid-Level,4,1,51385
+50,27,Bachelor,Marketing,Senior,3,3,76558
+29,6,Master,Marketing,Senior,2,0,53480
+38,14,Master,Finance,Junior,4,1,51354
+47,22,PhD,Marketing,Senior,1,1,81873
+29,6,Master,Engineering,Lead,2,5,64864
+48,25,Bachelor,Sales,Senior,5,7,80737
+32,7,Bachelor,HR,Junior,2,4,31565
+30,4,Master,Marketing,Lead,4,2,66493
+45,20,Bachelor,Engineering,Mid-Level,2,2,56689
+37,13,Bachelor,HR,Mid-Level,1,6,42260
+29,3,Bachelor,Sales,Junior,1,0,20000
+44,22,Bachelor,HR,Mid-Level,5,6,61939
+34,9,Bachelor,Engineering,Lead,3,3,66560
+43,19,Bachelor,Operations,Senior,4,0,64364
+40,14,High School,Operations,Mid-Level,4,1,48310
+42,17,High School,HR,Manager,3,7,72630
+42,19,PhD,Finance,Manager,1,1,88382
+37,12,Bachelor,HR,Manager,1,2,60954
+50,28,Bachelor,Marketing,Mid-Level,2,3,64330
+32,7,Master,Marketing,Senior,5,4,64888
+34,8,Bachelor,Operations,Director,5,3,89239
+41,15,PhD,Finance,Lead,5,1,94303
+43,18,Master,Engineering,Junior,2,4,54470
+41,15,High School,Marketing,Junior,5,3,44162
+29,6,Bachelor,Operations,Senior,3,7,52112
+38,13,Master,Sales,Manager,2,7,75299
+50,27,PhD,Operations,Senior,3,3,92061
+36,13,Bachelor,Marketing,Senior,2,4,57956
+48,24,Master,Marketing,Junior,5,1,64862
+51,26,Bachelor,Operations,Senior,3,3,73108
+29,3,PhD,Engineering,Lead,3,4,73190
+48,25,Bachelor,HR,Mid-Level,3,5,61406
+38,14,PhD,Marketing,Lead,2,7,81019
+27,2,Master,Operations,Director,4,5,89427
+29,4,Master,Operations,Mid-Level,5,1,49790
+22,0,Bachelor,Finance,Senior,3,4,45954
+24,2,Bachelor,HR,Mid-Level,4,5,39962
+37,14,Bachelor,Sales,Lead,5,4,73337
+45,23,Bachelor,Engineering,Senior,5,3,79760
+49,26,Bachelor,Sales,Senior,3,1,72409
+33,7,Master,HR,Lead,3,5,65253
+51,28,Bachelor,HR,Mid-Level,2,6,65623
+25,3,High School,HR,Manager,4,3,54467
+27,1,PhD,Sales,Senior,4,7,61874
+50,28,Master,HR,Junior,3,6,66008
+46,23,PhD,Operations,Senior,5,6,90309
+47,23,PhD,Sales,Lead,3,0,89952
+34,9,Bachelor,HR,Mid-Level,5,0,47138
+25,3,Bachelor,Operations,Manager,5,1,61333
+25,2,Master,Finance,Manager,3,5,69826
+27,1,Master,HR,Mid-Level,1,5,38028
+46,24,Bachelor,Sales,Director,4,5,109025
+38,16,Master,Marketing,Junior,5,4,54657
+47,22,Bachelor,HR,Mid-Level,5,3,63116
+43,20,Bachelor,Marketing,Junior,1,5,44142
+47,23,Bachelor,Operations,Manager,2,3,74407
+45,19,Master,Finance,Senior,1,1,66548
+45,22,Master,Engineering,Junior,1,6,59017
+38,12,High School,Finance,Mid-Level,5,5,51002
+26,4,Master,HR,Senior,4,1,55817
+54,29,Bachelor,Marketing,Junior,1,5,52538
+45,20,Bachelor,Marketing,Manager,2,0,74079
+53,29,Master,Sales,Lead,3,2,91103
+33,8,PhD,Marketing,Senior,1,1,61120
+46,24,Master,Sales,Director,1,5,106193
+52,28,Master,Operations,Mid-Level,2,7,71877
+47,24,Master,Engineering,Director,4,2,117985
+52,27,Master,HR,Senior,1,1,74640
+45,21,High School,Sales,Senior,1,7,57100
+27,5,Bachelor,Engineering,Junior,4,7,40959
+30,4,Bachelor,Marketing,Manager,2,4,55688
+50,24,Bachelor,Marketing,Mid-Level,1,7,60430
+31,9,Master,Engineering,Junior,4,5,51753
+29,7,Bachelor,Marketing,Junior,1,4,30527
+32,6,High School,Operations,Senior,3,0,42822
+30,6,Bachelor,Operations,Senior,5,5,53928
+31,5,Master,Engineering,Lead,3,6,70502
+42,20,High School,Sales,Manager,1,7,71119
+53,28,Master,Sales,Junior,2,0,60444
+42,19,Bachelor,Engineering,Lead,5,2,83948
+27,2,Bachelor,Sales,Junior,3,1,24797
+43,18,Master,Sales,Manager,4,7,88148
+43,21,Master,Operations,Lead,2,3,78175
+40,14,Bachelor,Sales,Senior,3,0,56642
+27,3,Master,Finance,Lead,4,3,63941
+52,27,Master,HR,Mid-Level,1,7,69975
+37,11,Bachelor,Marketing,Senior,4,3,60908
+29,5,Master,Finance,Lead,3,7,66404
+43,18,Master,Sales,Senior,3,1,70539
+27,3,Master,Operations,Mid-Level,1,2,32642
+40,14,Master,Engineering,Senior,4,1,70345
+31,8,Master,Sales,Lead,4,5,72268
+30,4,Master,Operations,Mid-Level,1,0,36259
+34,12,Master,HR,Junior,4,3,48304
+46,22,Master,Sales,Lead,1,1,76365
+48,25,Master,Engineering,Lead,2,7,97952
+41,17,Master,Operations,Junior,3,1,51638
+53,29,Master,Operations,Mid-Level,2,1,67209
+54,29,Bachelor,Operations,Junior,5,0,59439
+26,4,Master,HR,Mid-Level,5,2,51409
+48,24,Master,Sales,Senior,5,6,87512
+41,15,High School,HR,Lead,1,1,56150
+52,26,Master,Marketing,Senior,4,0,81574
+43,18,Bachelor,Marketing,Senior,2,3,62826
+35,13,Bachelor,Sales,Mid-Level,2,7,45653
+46,24,Master,HR,Lead,2,5,84125
+55,29,Bachelor,Engineering,Senior,2,6,83765
+38,15,Master,Operations,Director,5,4,103913
+51,26,Master,Operations,Senior,2,6,80463
+39,14,Bachelor,Sales,Junior,4,7,46529
+47,21,High School,Marketing,Senior,5,6,72183
+29,3,Bachelor,Marketing,Mid-Level,2,7,33480
+29,6,Master,Operations,Senior,1,0,48664
+38,15,PhD,Sales,Junior,3,4,56648
+45,23,Master,HR,Junior,3,1,58549
+46,21,Bachelor,Marketing,Manager,3,1,82634
+45,20,Master,HR,Mid-Level,5,6,71079
+47,21,Bachelor,Marketing,Lead,2,0,69398
+42,20,Master,Marketing,Mid-Level,5,4,72252
+32,7,Bachelor,Finance,Senior,4,1,56703
+38,16,Master,Marketing,Senior,1,3,67817
+37,15,Bachelor,Engineering,Senior,1,2,60507
+52,26,PhD,Sales,Mid-Level,3,2,77029
+44,22,Bachelor,Sales,Mid-Level,3,1,59441
+32,9,Master,HR,Junior,3,4,42044
+32,9,PhD,Marketing,Mid-Level,2,5,57460
+50,26,Bachelor,Engineering,Senior,4,1,79843
+27,1,PhD,HR,Manager,4,5,73955
+53,29,Master,Finance,Manager,4,5,103361
+31,8,High School,HR,Lead,4,7,58343
+40,16,Bachelor,HR,Lead,3,7,69018
+36,10,Master,Marketing,Senior,1,4,57576
+35,9,High School,Finance,Mid-Level,3,5,40453
+43,21,Master,HR,Manager,4,3,86882
+49,24,Bachelor,Engineering,Senior,3,4,79219
+38,16,Master,Engineering,Senior,4,1,77935
+29,3,High School,Sales,Junior,5,6,27984
+38,15,Master,Finance,Mid-Level,1,3,50840
+42,19,PhD,Finance,Senior,5,0,85782
+36,14,PhD,Sales,Manager,2,2,82543
+50,24,Master,HR,Senior,3,1,79108
+49,26,Bachelor,Finance,Mid-Level,2,1,62394
+46,20,Master,Engineering,Director,3,1,108961
+27,4,High School,Engineering,Junior,5,3,36597
+31,5,High School,Marketing,Mid-Level,4,0,35771
+40,16,Bachelor,Finance,Junior,4,6,48437
+26,0,Bachelor,HR,Lead,3,4,46749
+50,24,Master,Sales,Manager,4,7,92603
+40,18,Master,Sales,Mid-Level,5,0,70559
+27,3,Bachelor,HR,Manager,4,3,62319
+41,16,Bachelor,Operations,Mid-Level,5,1,54512
+30,8,PhD,Marketing,Manager,2,2,78816
+48,23,Bachelor,Sales,Lead,5,1,80963
+24,1,Bachelor,Finance,Lead,1,4,50350
+32,7,Bachelor,Marketing,Junior,1,5,29060
+40,14,Master,Finance,Director,1,2,93482
+31,6,Master,Engineering,Lead,3,1,70059
+48,26,Bachelor,Marketing,Mid-Level,3,6,66475
+27,5,High School,Sales,Lead,3,2,50796
+25,0,Master,Marketing,Mid-Level,5,5,47931
+36,14,Master,Marketing,Manager,3,7,81710
+44,22,Bachelor,Marketing,Junior,2,0,49001
+50,25,PhD,Operations,Lead,1,3,92667
+30,6,Bachelor,Marketing,Senior,5,7,61197
+52,28,Bachelor,Finance,Junior,1,1,54539
+52,29,PhD,Engineering,Mid-Level,3,4,88178
+46,24,Bachelor,HR,Junior,5,0,56898
+41,16,Master,Marketing,Senior,4,7,72187
+23,1,Bachelor,Sales,Mid-Level,2,1,31029
+52,26,Bachelor,Marketing,Senior,3,0,71170
+30,8,PhD,Sales,Mid-Level,3,7,58355
+50,28,Bachelor,Finance,Mid-Level,2,4,67940
+32,8,Master,Sales,Lead,2,1,61625
+37,12,Bachelor,HR,Junior,4,5,41415
+27,5,Bachelor,Engineering,Manager,3,5,65105
+29,5,High School,Sales,Manager,3,4,58410
+42,19,Master,Sales,Senior,1,2,64133
+43,19,Bachelor,Engineering,Senior,5,4,76628
+44,20,Master,HR,Manager,5,2,86916
+26,2,Bachelor,Marketing,Junior,1,1,20860
+38,16,PhD,Sales,Junior,5,7,66033
+38,16,Bachelor,Engineering,Mid-Level,2,2,54563
+34,11,Master,Finance,Lead,5,1,75350
+41,15,Master,Engineering,Junior,5,1,61968
+40,14,Master,Finance,Senior,1,6,61121
+38,12,Master,HR,Director,4,3,98215
+45,22,Master,Marketing,Manager,5,1,94130
+26,0,Master,Engineering,Senior,5,2,61115
+42,16,Bachelor,Operations,Junior,4,3,46015
+26,2,High School,Sales,Lead,1,3,42477
+47,25,PhD,HR,Senior,4,1,91649
+36,14,Master,Engineering,Junior,1,4,48488
+27,3,Master,Sales,Junior,2,4,30664
+27,3,Bachelor,Engineering,Manager,1,5,60221
+41,17,Bachelor,Finance,Senior,2,3,62339
+38,16,Bachelor,Engineering,Lead,2,1,73229
+44,18,Master,Operations,Manager,1,6,76396
+34,10,Bachelor,Engineering,Senior,3,4,59283
+42,19,Bachelor,Engineering,Senior,1,6,67087
+26,2,Bachelor,Operations,Mid-Level,5,1,35419
+32,7,High School,HR,Mid-Level,5,1,39465
+37,13,Master,Engineering,Mid-Level,3,7,62440
+47,25,Bachelor,Operations,Lead,2,3,75940
+24,0,Master,Sales,Senior,3,7,49507
+38,13,Bachelor,Finance,Manager,5,6,78840
+24,1,Bachelor,Finance,Mid-Level,3,7,41013
+54,28,High School,Engineering,Senior,1,5,72073
+46,22,High School,HR,Senior,3,3,65129
+28,3,Bachelor,HR,Senior,2,0,40016
+48,23,Bachelor,Sales,Lead,1,7,72991
+49,26,Master,Engineering,Mid-Level,4,6,81629
+50,28,Bachelor,Finance,Senior,5,4,89095
+42,18,Master,HR,Junior,5,4,58664
+30,5,Master,Engineering,Mid-Level,3,4,51667
+47,24,Master,HR,Senior,1,2,73496
+26,0,High School,Operations,Senior,4,1,37740
+41,16,Bachelor,HR,Director,1,3,87769
+30,7,Bachelor,Finance,Senior,5,4,62421
+40,18,Bachelor,Marketing,Lead,1,0,63448
+42,20,PhD,Sales,Senior,4,4,85680
+25,0,Bachelor,Sales,Senior,3,5,46991
+29,4,Bachelor,Finance,Junior,2,1,30142
+50,26,Master,HR,Mid-Level,1,6,66269
+38,15,Master,Engineering,Mid-Level,2,1,59051
+30,5,Master,HR,Senior,5,7,61791
+31,7,High School,Finance,Junior,3,6,30423
+36,12,Bachelor,Sales,Junior,3,6,43419
+40,15,Bachelor,HR,Mid-Level,1,7,48630
+51,29,High School,Sales,Director,3,3,102985
+25,2,Bachelor,Engineering,Mid-Level,1,7,37575
+41,18,High School,Sales,Senior,1,2,52822
+33,11,High School,Sales,Junior,2,6,33568
+40,15,Bachelor,Marketing,Senior,3,6,63765
+49,26,Bachelor,Marketing,Mid-Level,1,7,60654
+35,10,Master,Operations,Mid-Level,2,3,46416
+34,9,Master,Marketing,Senior,4,4,65481
+48,24,Master,Sales,Junior,2,5,57603
+41,19,Bachelor,Finance,Junior,2,0,46241
+28,3,Bachelor,Sales,Mid-Level,1,3,29948
+37,11,Bachelor,Finance,Junior,5,2,45455
+44,22,Master,Finance,Junior,5,3,64954
+24,1,Master,Marketing,Mid-Level,5,1,47728
+47,23,High School,HR,Lead,2,4,69185
+44,21,PhD,Engineering,Senior,1,4,86774
+41,18,High School,Marketing,Senior,3,6,59535
+46,24,Bachelor,Marketing,Mid-Level,2,4,61050
+27,4,Master,HR,Manager,2,4,63134
+32,7,Master,Engineering,Mid-Level,1,7,54099
+29,6,Master,Sales,Junior,4,4,43297
+37,13,Master,Operations,Senior,2,4,62249
+47,23,Bachelor,Operations,Junior,4,0,52439
+48,22,Master,Sales,Mid-Level,4,2,66993
+26,2,High School,Marketing,Senior,5,6,49022
+40,17,Master,Engineering,Manager,1,7,81135
+39,15,Bachelor,Marketing,Senior,4,4,62327
+44,22,Master,Finance,Lead,1,6,83424
+42,18,Bachelor,Marketing,Director,5,2,99075
+43,18,Master,Marketing,Junior,1,7,49460
+39,17,Bachelor,Sales,Mid-Level,2,5,48801
+45,19,Master,Sales,Mid-Level,4,4,64995
+40,15,High School,Sales,Mid-Level,1,6,41369
+30,7,High School,Operations,Mid-Level,3,3,36869
+50,27,Bachelor,Finance,Manager,1,7,88335
+23,0,Bachelor,Sales,Lead,4,7,52662
+41,16,Master,Engineering,Senior,5,6,81268
+36,11,Bachelor,Operations,Mid-Level,5,4,59305
+54,29,PhD,HR,Lead,4,1,100299
+42,20,Bachelor,Engineering,Director,2,0,98235
+32,10,Bachelor,Engineering,Lead,2,3,63068
+27,4,Master,Sales,Junior,5,3,41811
+50,26,Master,HR,Senior,5,1,84414
+34,11,Bachelor,HR,Junior,4,4,40231
+42,16,Master,Operations,Mid-Level,2,7,56657
+27,5,Master,HR,Junior,5,7,44943
+25,0,Bachelor,Finance,Senior,2,0,39089
+26,4,PhD,Sales,Senior,5,3,69038
+49,24,PhD,HR,Junior,1,0,60542
+53,27,Master,Operations,Mid-Level,3,3,71893
+39,13,Bachelor,Finance,Senior,1,4,52171
+26,4,Master,Marketing,Mid-Level,5,5,52613
+46,21,High School,Marketing,Junior,3,3,41728
+49,23,High School,Finance,Mid-Level,3,5,58748
+49,26,Bachelor,Operations,Lead,5,3,87015
+23,0,Bachelor,Finance,Junior,5,7,37591
+54,29,Master,Sales,Junior,2,2,63468
+39,17,Master,Sales,Mid-Level,5,4,67750
+41,15,Master,Marketing,Manager,4,1,81901
+30,8,Bachelor,HR,Senior,5,5,57581
+41,18,Bachelor,Operations,Senior,4,1,70485
+47,21,Bachelor,Marketing,Mid-Level,5,4,66854
+26,4,PhD,HR,Senior,2,6,57954
+50,26,High School,HR,Junior,4,1,48730
+26,1,Master,Sales,Senior,1,4,44269
+54,29,Master,Engineering,Manager,4,7,109683
+38,14,Bachelor,Engineering,Senior,2,1,61397
+29,6,Master,Finance,Manager,4,5,71251
+29,3,Bachelor,Sales,Lead,5,2,58245
+25,0,Master,HR,Junior,5,1,35995
+36,12,PhD,Operations,Manager,2,5,76068
+43,19,Bachelor,Engineering,Junior,3,3,53348
+44,21,Bachelor,HR,Senior,5,4,71673
+29,6,Master,Engineering,Junior,1,0,33528
+36,14,PhD,Engineering,Junior,2,6,64009
+47,22,Bachelor,Engineering,Mid-Level,4,7,67784
+35,13,Master,Operations,Mid-Level,4,0,54265
+46,22,Master,Sales,Senior,1,7,70538
+44,18,Master,Operations,Senior,5,4,76604
+47,21,Bachelor,Marketing,Junior,2,7,53232
+51,28,Master,HR,Junior,1,2,55707
+49,23,PhD,Sales,Senior,5,1,89486
+45,19,Bachelor,Sales,Mid-Level,2,2,52041
+54,28,Bachelor,Sales,Lead,4,0,82862
+47,23,PhD,Sales,Senior,2,6,82954
+43,17,Bachelor,Operations,Lead,3,5,71088
+35,9,Master,Sales,Senior,2,6,57288
+34,8,Bachelor,Finance,Mid-Level,3,4,44922
+46,24,Bachelor,HR,Senior,2,4,67437
+31,7,Master,Sales,Mid-Level,3,2,47192
+48,25,Bachelor,HR,Mid-Level,4,5,66486
+51,29,Bachelor,Finance,Lead,5,2,93973
+53,28,Bachelor,Finance,Mid-Level,3,1,71975
+33,9,Master,HR,Lead,3,3,61483
+40,16,Bachelor,Engineering,Lead,4,5,78365
+26,1,Bachelor,Marketing,Manager,3,3,53971
+30,5,PhD,Engineering,Manager,1,6,76229
+50,25,Bachelor,Engineering,Mid-Level,4,1,72261
+27,4,Master,Operations,Mid-Level,1,7,41695
+53,27,Bachelor,Engineering,Senior,4,7,88389
+53,29,Master,Sales,Mid-Level,3,3,76770
+34,8,Bachelor,Operations,Senior,1,0,43252
+30,4,PhD,Operations,Lead,3,6,72597
+42,17,Bachelor,Finance,Senior,4,3,72093
+48,25,Bachelor,Engineering,Mid-Level,3,1,67777
+41,19,High School,Finance,Junior,1,3,41654
+31,8,Bachelor,HR,Mid-Level,1,4,36182
+42,16,Bachelor,Marketing,Junior,3,2,47020
+49,26,Bachelor,Operations,Manager,2,0,79876
+41,16,Master,HR,Mid-Level,4,4,60480
+33,11,Bachelor,HR,Junior,4,4,38460
+31,6,Bachelor,Sales,Junior,3,1,30352
+48,26,Master,Marketing,Senior,2,2,78368
+28,2,Master,HR,Senior,1,2,43008
+31,9,Bachelor,HR,Mid-Level,5,5,49299
+23,1,Bachelor,Marketing,Junior,5,6,33146
+46,24,High School,Marketing,Mid-Level,3,0,53646
+25,2,Master,HR,Mid-Level,2,6,41971
+38,15,Master,Marketing,Senior,2,1,66923
+27,1,Bachelor,HR,Senior,4,0,46762
+49,27,Master,HR,Mid-Level,1,5,66231
+47,23,Master,Sales,Mid-Level,2,3,64055
+35,9,Master,Engineering,Director,5,4,102673
+27,5,Master,HR,Senior,1,0,48329
+43,21,Bachelor,Finance,Senior,1,6,66539
+48,25,Bachelor,Operations,Junior,3,4,59687
+36,10,Bachelor,Engineering,Senior,2,1,58674
+44,22,High School,Engineering,Junior,3,6,54030
+28,6,Bachelor,Engineering,Senior,2,3,52616
+52,26,PhD,Sales,Director,4,1,124702
+52,28,High School,HR,Mid-Level,3,7,60768
+40,14,Bachelor,Sales,Junior,3,3,43579
+31,5,Bachelor,HR,Junior,5,3,33825
+43,19,PhD,Sales,Mid-Level,3,4,69676
+52,26,Bachelor,Sales,Junior,2,1,48023
+30,8,Bachelor,Operations,Junior,5,1,39328
+47,21,High School,Finance,Lead,3,0,71699
+43,19,Bachelor,Sales,Senior,3,6,65677
+36,11,PhD,Operations,Mid-Level,4,7,62841
+44,18,PhD,Marketing,Manager,3,1,93857
+42,19,High School,Finance,Junior,1,0,37532
+24,2,PhD,Sales,Director,5,7,98365
+36,14,Master,Engineering,Mid-Level,1,2,59643
+24,1,Master,Marketing,Manager,5,2,67885
+52,29,Bachelor,Marketing,Senior,4,7,85577
+46,20,Bachelor,Operations,Lead,3,2,69698
+24,1,Bachelor,Marketing,Director,3,5,76990
+46,21,Master,Finance,Mid-Level,3,1,67704
+26,2,Bachelor,Sales,Director,5,5,83784
+28,5,High School,Sales,Mid-Level,3,6,35487
+37,14,Bachelor,Engineering,Mid-Level,1,1,47222
+51,26,Master,Operations,Mid-Level,3,0,65004
+31,9,Bachelor,Engineering,Senior,4,5,66231
+30,8,Master,Marketing,Junior,1,5,36144
+26,0,PhD,Engineering,Senior,3,6,65578
+40,15,High School,Finance,Senior,3,5,60903
+29,5,Master,Sales,Lead,2,3,60117
+32,8,Bachelor,Marketing,Lead,5,0,63182
+51,26,Master,Engineering,Mid-Level,1,2,72519
+27,3,Bachelor,Operations,Mid-Level,2,0,31627
+48,26,Master,Finance,Mid-Level,4,3,77097
+51,27,Master,Finance,Junior,5,6,74751
+25,1,PhD,Engineering,Junior,1,6,45564
+53,28,Master,Sales,Mid-Level,3,1,70639
+28,3,Bachelor,Engineering,Mid-Level,1,0,35430
+24,0,Master,Marketing,Director,3,7,83442
+41,18,Master,Engineering,Senior,5,7,81227
+50,25,Master,Finance,Mid-Level,3,6,70074
+50,24,High School,Engineering,Senior,4,5,74270
+35,9,PhD,Sales,Junior,3,6,50483
+42,20,Master,Operations,Mid-Level,4,6,71345
+38,14,Master,HR,Senior,5,6,74696
+49,26,Bachelor,Engineering,Senior,5,6,88776
+43,21,Master,Sales,Mid-Level,1,7,59425
+42,18,Bachelor,Sales,Director,4,7,101222
+40,15,Master,Operations,Manager,4,2,85612
+46,20,Bachelor,Finance,Senior,2,2,63571
+49,26,Master,Sales,Senior,2,1,77612
+49,23,PhD,Sales,Senior,2,6,86822
+46,21,High School,Sales,Mid-Level,3,7,56631
+27,3,PhD,Sales,Mid-Level,2,0,50203
+26,1,Bachelor,Marketing,Junior,4,3,30125
+54,29,Master,Marketing,Senior,3,1,85506
+50,24,Master,Finance,Senior,5,7,89519
+35,12,Master,Engineering,Mid-Level,1,0,53466
+52,27,Master,Sales,Director,2,6,110569
+26,0,Master,Operations,Manager,5,4,68584
+39,16,Bachelor,Engineering,Lead,4,6,79788
+36,12,Bachelor,Operations,Senior,1,2,49525
+27,3,Master,Engineering,Manager,5,3,80592
+28,6,Master,Finance,Junior,1,7,37169
+42,16,Master,Sales,Lead,2,7,77115
+31,8,Master,Sales,Junior,4,5,47714
+28,3,Bachelor,HR,Lead,1,3,48311
+42,18,Master,Operations,Mid-Level,5,5,65169
+23,0,Bachelor,Engineering,Manager,2,3,58218
+35,9,Bachelor,Engineering,Manager,2,2,71716
+25,3,High School,Marketing,Junior,5,5,27462
+32,8,Bachelor,HR,Senior,5,0,55724
+35,12,Bachelor,Marketing,Director,1,5,87224
+36,13,Bachelor,Marketing,Senior,3,1,57869
+32,9,Master,Marketing,Manager,2,0,70419
+31,5,Bachelor,Operations,Senior,1,1,43318
+41,15,Bachelor,Operations,Mid-Level,5,6,57464
+31,5,Bachelor,Finance,Mid-Level,1,3,36517
+41,16,Bachelor,Finance,Mid-Level,5,0,59383
+32,9,Bachelor,Marketing,Lead,4,3,64895
+41,17,High School,HR,Mid-Level,5,6,59105
+52,26,Master,Engineering,Senior,5,4,93072
+47,21,Master,Operations,Senior,5,7,80993
+40,17,Master,HR,Senior,3,3,71483
+28,2,Bachelor,Sales,Manager,5,6,62714
+44,19,Bachelor,Operations,Director,2,3,92070
+51,26,Master,Operations,Mid-Level,2,6,66983
+46,20,Bachelor,Finance,Lead,1,1,68988
+47,24,Bachelor,Engineering,Lead,3,6,85375
+50,27,High School,Engineering,Senior,1,5,72298
+37,14,Bachelor,Sales,Director,2,4,88115
+36,14,Bachelor,Sales,Mid-Level,2,3,47778
+29,3,Bachelor,Operations,Junior,4,6,33328
+51,28,Master,Marketing,Manager,5,6,102292
+51,26,Bachelor,Finance,Mid-Level,2,3,65385
+32,8,Master,Finance,Lead,1,7,66966
+50,26,Master,Operations,Manager,1,4,82678
+48,25,Master,HR,Junior,5,4,68086
+42,18,Master,Marketing,Manager,5,6,90587
+47,23,PhD,Operations,Mid-Level,4,0,78206
+49,27,High School,Marketing,Senior,3,1,68866
+41,16,Bachelor,Marketing,Senior,1,4,54521
+35,10,High School,Marketing,Manager,5,4,68940
+46,24,Master,Operations,Junior,1,2,51006
+30,8,Master,Finance,Senior,5,5,70799
+33,9,Bachelor,Finance,Senior,2,4,52182
+43,17,PhD,Marketing,Lead,1,1,78864
+43,19,High School,HR,Senior,2,5,60891
+34,12,PhD,Engineering,Junior,1,5,57097
+32,7,Bachelor,Operations,Mid-Level,3,3,40855
+30,6,Bachelor,Engineering,Mid-Level,4,3,48444
+42,16,Bachelor,HR,Lead,2,3,65965
+44,20,Bachelor,Operations,Mid-Level,5,3,62877
+45,22,Bachelor,Marketing,Mid-Level,3,2,57426
+38,14,Bachelor,Finance,Director,1,4,90502
+41,19,Master,Engineering,Junior,2,3,55096
+39,14,Bachelor,Sales,Director,1,6,87944
+25,0,Bachelor,Sales,Senior,1,0,32786
+46,24,Master,HR,Lead,1,3,82725
+36,13,Master,Marketing,Mid-Level,4,4,61126
+26,4,Bachelor,Engineering,Junior,4,3,35187
+34,10,Bachelor,Marketing,Lead,5,2,67998
+37,15,Bachelor,Engineering,Lead,2,1,68457
+23,1,Bachelor,HR,Lead,3,1,47920
+30,7,Master,HR,Junior,3,4,40194
+34,10,Bachelor,Sales,Lead,3,6,61144
+54,28,Bachelor,Marketing,Lead,1,1,78622
+43,17,Master,Operations,Senior,4,7,75309
+27,2,Bachelor,Sales,Lead,2,1,48602
+51,29,Master,Marketing,Lead,1,0,84760
+50,25,Bachelor,Sales,Senior,4,4,77319
+23,0,PhD,Operations,Junior,4,6,44582
+36,10,Bachelor,Finance,Senior,2,4,55909
+37,15,Master,Finance,Junior,2,1,45876
+40,17,Master,Finance,Mid-Level,2,1,57323
+52,29,High School,Finance,Mid-Level,1,1,57763
+37,15,Master,Engineering,Junior,5,5,59548
+45,22,PhD,Finance,Mid-Level,2,2,73848
+31,9,Master,Operations,Junior,5,3,50122
+39,17,Master,HR,Lead,1,7,74903
+29,5,Master,HR,Manager,5,2,73979
+43,18,Bachelor,Engineering,Junior,3,4,54055
+26,3,Bachelor,Finance,Director,5,7,93530
+49,26,Master,Finance,Senior,2,0,80887
+36,12,Bachelor,Finance,Mid-Level,1,3,45751
+47,23,Master,Sales,Junior,2,0,51722
+37,13,PhD,Marketing,Senior,3,6,78265
+28,2,Bachelor,Sales,Lead,2,5,50696
+35,9,Bachelor,Marketing,Lead,2,4,58640
+31,5,Master,Finance,Junior,2,5,37844
+22,0,Bachelor,Finance,Junior,4,4,29902
+45,22,Master,Sales,Mid-Level,3,0,66913
+48,23,Bachelor,Sales,Mid-Level,2,0,55543
+48,26,Master,Marketing,Mid-Level,2,0,66176
+36,13,High School,HR,Mid-Level,2,4,38556
+30,7,Master,Marketing,Lead,1,1,59241
+42,18,Bachelor,Sales,Manager,4,0,76880
+37,13,Master,Operations,Mid-Level,1,5,47924
+31,9,Bachelor,Sales,Manager,4,6,67035
+40,16,Master,Operations,Mid-Level,2,3,56618
+31,8,Master,Engineering,Senior,3,4,65323
+52,28,Bachelor,Sales,Mid-Level,5,7,71929
+31,5,High School,Engineering,Senior,5,5,55957
+34,10,High School,HR,Director,2,2,78598
+47,24,Master,Marketing,Senior,1,6,74857
+28,6,Master,Operations,Mid-Level,3,2,45581
+41,16,Bachelor,Marketing,Senior,4,3,65785
+51,27,Bachelor,Engineering,Junior,2,1,56346
+50,27,Bachelor,Operations,Manager,3,0,86297
+25,0,Master,Marketing,Senior,3,4,47583
+46,21,Bachelor,Sales,Mid-Level,4,5,62623
+30,4,PhD,Finance,Senior,3,7,68531
+33,8,Bachelor,Engineering,Senior,1,0,50160
+40,17,Master,Marketing,Junior,1,5,48606
+46,23,Bachelor,Engineering,Senior,1,4,70045
+50,26,Bachelor,Engineering,Mid-Level,3,2,69930
+44,20,Master,Operations,Lead,1,0,73985
+25,1,Master,Operations,Lead,4,3,58115
+53,28,PhD,Finance,Lead,3,1,101447
+50,25,Bachelor,Sales,Senior,5,3,81884
+36,10,Bachelor,Engineering,Senior,3,1,60029
+50,26,Master,Marketing,Junior,4,6,67193
+49,27,Master,HR,Lead,5,5,99926
+31,5,Bachelor,Engineering,Mid-Level,3,0,43177
+47,25,High School,Engineering,Senior,1,0,66463
+32,7,High School,Finance,Mid-Level,2,6,37904
+29,3,Master,Sales,Junior,2,1,31995
+43,17,Bachelor,HR,Senior,1,2,55222
+50,27,Bachelor,Operations,Junior,2,4,53779
+35,10,Bachelor,Operations,Lead,2,3,59404
+29,4,Bachelor,Marketing,Mid-Level,1,6,33053
+40,14,High School,HR,Junior,1,7,30960
+52,27,Bachelor,Operations,Senior,3,7,75315
+43,17,High School,Marketing,Junior,3,5,39704
+24,1,Master,Sales,Mid-Level,1,6,34834
+47,21,Bachelor,Marketing,Lead,4,3,77252
+35,10,Bachelor,Operations,Junior,2,3,32498
+50,25,Master,Finance,Lead,3,5,92172
+50,24,Master,Finance,Junior,2,5,64207
+38,12,Bachelor,Finance,Mid-Level,5,0,54514
+29,3,Bachelor,Operations,Lead,1,3,47012
+45,21,Bachelor,Finance,Mid-Level,4,4,64686
+31,6,Master,HR,Junior,5,7,42013
+53,28,PhD,Sales,Mid-Level,5,4,85304
+34,10,Master,Marketing,Mid-Level,5,1,59022
+47,21,Master,Marketing,Lead,1,6,79916
+46,23,Master,Operations,Mid-Level,3,5,68771
+29,3,Bachelor,Finance,Lead,1,0,48244
+53,27,High School,Finance,Manager,3,4,81410
+38,14,Master,Engineering,Mid-Level,5,2,65742
+25,0,PhD,Sales,Manager,5,7,75748
+48,22,Bachelor,HR,Mid-Level,4,0,61157
+27,2,Master,Marketing,Director,3,0,82685
+35,13,Bachelor,Engineering,Junior,5,4,55980
+30,5,Bachelor,Engineering,Senior,2,2,53935
+40,17,High School,Operations,Senior,4,1,62247
+47,24,Bachelor,Marketing,Mid-Level,1,4,54966
+26,0,Master,Operations,Senior,4,2,51981
+30,5,Bachelor,HR,Lead,2,0,49544
+31,5,Master,Engineering,Junior,3,7,46155
+44,20,Master,Engineering,Junior,1,2,53388
+38,15,PhD,Sales,Lead,1,0,77452
+54,28,Bachelor,HR,Senior,3,6,75526
+28,4,Bachelor,Engineering,Director,4,4,84905
+42,16,Bachelor,HR,Lead,5,5,79267
+34,9,PhD,Marketing,Director,4,4,105684
+52,27,PhD,Finance,Lead,2,6,96261
+45,20,Bachelor,Engineering,Mid-Level,5,3,68175
+42,17,Master,Sales,Junior,4,3,53746
+28,6,Bachelor,Marketing,Lead,3,3,57711
+26,2,Master,HR,Senior,2,4,50505
+36,12,High School,Operations,Junior,2,1,30191
+39,14,Master,Marketing,Mid-Level,2,4,55307
+41,19,Bachelor,Engineering,Director,5,7,111310
+43,18,Master,HR,Senior,1,6,68257
+24,2,Master,Finance,Mid-Level,5,7,49049
+28,3,Master,Marketing,Senior,4,6,57102
+27,4,High School,Engineering,Mid-Level,1,5,31342
+23,0,Bachelor,Sales,Mid-Level,4,2,37012
+29,3,Bachelor,Operations,Mid-Level,1,4,28121
+36,11,Bachelor,HR,Junior,5,4,41128
+51,27,High School,Marketing,Lead,2,0,74498
+52,26,PhD,Marketing,Mid-Level,3,6,79382
+46,23,Master,Finance,Lead,2,0,81898
+34,9,Bachelor,Finance,Manager,5,0,77562
+48,22,Bachelor,Sales,Mid-Level,1,4,54974
+49,24,Bachelor,Operations,Senior,2,1,65877
+43,20,Master,Sales,Senior,5,2,78757
+54,28,Bachelor,Engineering,Manager,4,2,98414
+48,25,PhD,Engineering,Mid-Level,3,7,86825
+41,19,Bachelor,Sales,Senior,2,6,63951

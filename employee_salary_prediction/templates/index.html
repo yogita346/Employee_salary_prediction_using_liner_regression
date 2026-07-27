@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Employee Salary Predictor</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Space Grotesk', sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; padding: 2rem; }
+  h1 { text-align: center; font-size: 2rem; color: #38bdf8; margin-bottom: 0.4rem; }
+  .subtitle { text-align: center; color: #94a3b8; margin-bottom: 2rem; font-size: 0.9rem; }
+  .card { background: #1e293b; border-radius: 16px; padding: 2rem; max-width: 750px; margin: 0 auto; box-shadow: 0 25px 50px rgba(0,0,0,0.5); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  label { display: block; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.3rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+  input, select { width: 100%; padding: 0.65rem 1rem; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; font-family: inherit; font-size: 0.95rem; transition: border-color 0.2s; }
+  input:focus, select:focus { outline: none; border-color: #38bdf8; }
+  .full { grid-column: 1 / -1; }
+  button { width: 100%; padding: 1rem; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: white; font-weight: 700; font-size: 1rem; border: none; border-radius: 10px; cursor: pointer; margin-top: 1.5rem; transition: opacity 0.2s; }
+  button:hover { opacity: 0.9; }
+  .result { margin-top: 1.5rem; text-align: center; background: #0f172a; border-radius: 10px; padding: 1.5rem; display: none; }
+  .result-label { color: #94a3b8; font-size: 0.85rem; margin-bottom: 0.3rem; }
+  .result-amount { font-size: 2.8rem; font-weight: 700; color: #34d399; }
+  .result-sub { color: #64748b; font-size: 0.8rem; margin-top: 0.3rem; }
+  .error-msg { color: #f87171; font-size: 0.85rem; margin-top: 0.5rem; text-align: center; }
+</style>
+</head>
+<body>
+<h1>💼 Employee Salary Predictor</h1>
+<p class="subtitle">Multiple Linear Regression Model · Python + scikit-learn</p>
+<div class="card">
+  <form id="predForm">
+    <div class="grid">
+      <div><label>Age</label><input type="number" id="age" min="18" max="70" value="30" required/></div>
+      <div><label>Years of Experience</label><input type="number" id="experience" min="0" max="50" value="5" required/></div>
+      <div>
+        <label>Education Level</label>
+        <select id="education">
+          {% for e in educations %}<option>{{ e }}</option>{% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Department</label>
+        <select id="department">
+          {% for d in departments %}<option>{{ d }}</option>{% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Job Title</label>
+        <select id="job_title">
+          {% for j in job_titles %}<option>{{ j }}</option>{% endfor %}
+        </select>
+      </div>
+      <div><label>Performance Score (1–5)</label><input type="number" id="performance" min="1" max="5" value="3" required/></div>
+      <div class="full"><label>Number of Certifications</label><input type="number" id="certifications" min="0" max="20" value="2" required/></div>
+    </div>
+    <button type="submit">🔮 Predict Salary</button>
+    <div class="error-msg" id="errMsg"></div>
+  </form>
+  <div class="result" id="result">
+    <div class="result-label">Predicted Annual Salary</div>
+    <div class="result-amount" id="salaryOutput">—</div>
+    <div class="result-sub">Based on Multiple Linear Regression</div>
+  </div>
+</div>
+<script>
+document.getElementById('predForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  document.getElementById('errMsg').textContent = '';
+  const payload = {
+    age: document.getElementById('age').value,
+    experience: document.getElementById('experience').value,
+    education: document.getElementById('education').value,
+    department: document.getElementById('department').value,
+    job_title: document.getElementById('job_title').value,
+    performance: document.getElementById('performance').value,
+    certifications: document.getElementById('certifications').value,
+  };
+  try {
+    const res = await fetch('/predict', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload) });
+    const data = await res.json();
+    if (data.status === 'ok') {
+      document.getElementById('salaryOutput').textContent = '₹' + data.salary.toLocaleString('en-IN');
+      document.getElementById('result').style.display = 'block';
+    } else {
+      document.getElementById('errMsg').textContent = data.error;
+    }
+  } catch(err) {
+    document.getElementById('errMsg').textContent = 'Prediction failed. Is the server running?';
+  }
+});
+</script>
+</body>
+</html>
